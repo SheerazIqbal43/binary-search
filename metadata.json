@@ -1,0 +1,5 @@
+{
+  "name": "Binary Search Visualizer",
+  "description": "An educational web application that visually demonstrates the binary search algorithm on both sorted arrays and sorted singly linked lists, featuring step-by-step animations, interactive controls, and educational content.",
+  "requestFramePermissions": []
+}
